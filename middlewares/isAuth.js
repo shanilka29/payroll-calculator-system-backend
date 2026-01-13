@@ -1,31 +1,34 @@
 import jwt from "jsonwebtoken";
+import db from "../init/mysqlConnection.js";
 
 const secret_key = process.env.JWT_SECRET;
 
-export default function isAuth(req, res, next) {
+export default async function isAuth(req, res, next) {
   try {
-    const authorization = req.headers.authorization
-      ? req.headers.authorization.split(" ")
-      : [];
+    const authHeader = req.headers.authorization;
 
-    const token = authorization.length > 1 ? authorization[1] : null;
-
-    if (!token) {
+    if (!authHeader || !authHeader.startsWith("Bearer ")) {
       return res.status(401).json({ message: "No token provided" });
     }
 
+    const token = authHeader.split(" ")[1];
+
     const payload = jwt.verify(token, secret_key);
 
-    if (!payload) {
+    if (!payload?.id) {
       return res.status(401).json({ message: "Invalid token" });
     }
 
-    req.user = {
-      id: payload.id,
-      name: payload.name,
-      email: payload.email,
-      role: payload.role,
-    };
+    const [user] = await db.query(
+      "SELECT id, name, email, role FROM register WHERE id = ?",
+      [payload.id]
+    );
+
+    if (user.length === 0) {
+      return res.status(401).json({ message: "User not found" });
+    }
+
+    req.user = user[0];
 
     next();
   } catch (error) {

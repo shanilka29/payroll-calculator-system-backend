@@ -15,8 +15,8 @@ app.use(cors());
 app.use(
   morgan("combined", {
     stream: {
-      write: (message) => logger.info(message.trim())
-    }
+      write: (message) => logger.info(message.trim()),
+    },
   })
 );
 

@@ -1,3 +1,439 @@
 {"level":"info","message":"LOGIN_ATTEMPT | EMAIL: chamothlakshitha600@gmail.com","timestamp":"2025-11-26 20:30:36"}
 {"level":"info","message":"LOGIN_SUCCESS | EMAIL: chamothlakshitha600@gmail.com | ROLE: 1","timestamp":"2025-11-26 20:30:37"}
 {"level":"info","message":"::1 - - [27/Nov/2025:04:30:37 +0000] \"POST /api/auth/login HTTP/1.1\" 200 476 \"-\" \"PostmanRuntime/7.49.1\"","timestamp":"2025-11-26 20:30:37"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: admin124@gmail.com","timestamp":"2026-01-12 10:01:58"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: admin124@gmail.com | ROLE: 1","timestamp":"2026-01-12 10:01:58"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:01:58 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:01:58"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: admin124@gmail.com","timestamp":"2026-01-12 10:01:59"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: admin124@gmail.com | ROLE: 1","timestamp":"2026-01-12 10:01:59"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:01:59 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:01:59"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:02:00"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 5","timestamp":"2026-01-12 10:02:00"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:02:00 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:02:00"}
+{"level":"info","message":"GET_ALL_USERS | BY: admin124@gmail.com","timestamp":"2026-01-12 10:02:04"}
+{"level":"info","message":"GET_ALL_USERS_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:02:04"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:02:04 +0000] \"GET /api/auth/all-users HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:02:04"}
+{"level":"info","message":"GET_ALL_SALARIES | BY: admin124@gmail.com","timestamp":"2026-01-12 10:02:05"}
+{"level":"info","message":"GET_ALL_SALARIES_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:02:05"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:02:05 +0000] \"GET /api/salary/all-salaries HTTP/1.1\" 201 873 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:02:05"}
+{"level":"info","message":"GET_SALARY_DETAILS_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 12","timestamp":"2026-01-12 10:02:09"}
+{"level":"info","message":"GET_SALARY_DETAILS_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 12 | EMP_ID: 18","timestamp":"2026-01-12 10:02:09"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:02:09 +0000] \"GET /api/salary/preview/12 HTTP/1.1\" 200 414 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:02:09"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:02:11 +0000] \"POST /api/salary/create-pdf/12 HTTP/1.1\" 500 1627 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:02:11"}
+{"level":"info","message":"GET_SALARY_DETAILS_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 12","timestamp":"2026-01-12 10:13:36"}
+{"level":"info","message":"GET_SALARY_DETAILS_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 12 | EMP_ID: 18","timestamp":"2026-01-12 10:13:36"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:13:36 +0000] \"GET /api/salary/preview/12 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:13:36"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:13:38 +0000] \"POST /api/salary/create-pdf/12 HTTP/1.1\" 500 1627 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:13:38"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:13:40"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 5","timestamp":"2026-01-12 10:13:40"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:13:40 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:13:40"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: admin124@gmail.com","timestamp":"2026-01-12 10:13:56"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: admin124@gmail.com | ROLE: 1","timestamp":"2026-01-12 10:13:56"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:13:56 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:13:56"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:13:57"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 5","timestamp":"2026-01-12 10:13:57"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:13:57 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:13:57"}
+{"level":"info","message":"GET_ALL_SALARIES | BY: admin124@gmail.com","timestamp":"2026-01-12 10:14:00"}
+{"level":"info","message":"GET_ALL_SALARIES_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:14:00"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:14:00 +0000] \"GET /api/salary/all-salaries HTTP/1.1\" 201 873 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:14:00"}
+{"level":"info","message":"GET_SALARY_DETAILS_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 11","timestamp":"2026-01-12 10:14:03"}
+{"level":"info","message":"GET_SALARY_DETAILS_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 11 | EMP_ID: 18","timestamp":"2026-01-12 10:14:03"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:14:03 +0000] \"GET /api/salary/preview/11 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:14:03"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:14:04 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 500 1627 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:14:04"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:16:58 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 500 1627 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:16:58"}
+{"level":"info","message":"GET_SALARY_DETAILS_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 11","timestamp":"2026-01-12 10:17:01"}
+{"level":"info","message":"GET_SALARY_DETAILS_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 11 | EMP_ID: 18","timestamp":"2026-01-12 10:17:01"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:17:01 +0000] \"GET /api/salary/preview/11 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:17:01"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:17:02 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 500 1627 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:17:02"}
+{"level":"info","message":"GET_SALARY_DETAILS_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 11","timestamp":"2026-01-12 10:17:06"}
+{"level":"info","message":"GET_SALARY_DETAILS_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 11 | EMP_ID: 18","timestamp":"2026-01-12 10:17:06"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:17:06 +0000] \"GET /api/salary/preview/11 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:17:06"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:20:32 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 500 1627 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:20:32"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:20:36 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 500 1627 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:20:36"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:20:37 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 500 1627 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:20:37"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:20:38 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 500 1627 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:20:38"}
+{"level":"info","message":"GET_SALARY_DETAILS_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 11","timestamp":"2026-01-12 10:20:41"}
+{"level":"info","message":"GET_SALARY_DETAILS_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 11 | EMP_ID: 18","timestamp":"2026-01-12 10:20:41"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:20:41 +0000] \"GET /api/salary/preview/11 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:20:41"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:20:42 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 500 1627 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:20:42"}
+{"level":"info","message":"GET_SALARY_DETAILS_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 11","timestamp":"2026-01-12 10:21:29"}
+{"level":"info","message":"GET_SALARY_DETAILS_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 11 | EMP_ID: 18","timestamp":"2026-01-12 10:21:29"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:21:29 +0000] \"GET /api/salary/preview/11 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:21:29"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 11","timestamp":"2026-01-12 10:21:30"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 11 | FILE: salary_report_11_1768242090484.pdf","timestamp":"2026-01-12 10:21:30"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:21:30 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:21:30"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:21:33 +0000] \"GET /uploads/reports/salary_report_11_1768242090484.pdf HTTP/1.1\" 200 1455 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:21:33"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:21:33 +0000] \"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1\" 404 187 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:21:33"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:21:34 +0000] \"GET /favicon.ico HTTP/1.1\" 404 150 \"http://localhost:8000/uploads/reports/salary_report_11_1768242090484.pdf\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:21:34"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 11","timestamp":"2026-01-12 10:21:39"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 11 | FILE: salary_report_11_1768242099100.pdf","timestamp":"2026-01-12 10:21:39"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:21:39 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:21:39"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 11","timestamp":"2026-01-12 10:21:40"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 11 | FILE: salary_report_11_1768242100129.pdf","timestamp":"2026-01-12 10:21:40"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:21:40 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:21:40"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 11","timestamp":"2026-01-12 10:21:42"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 11 | FILE: salary_report_11_1768242102695.pdf","timestamp":"2026-01-12 10:21:42"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:21:42 +0000] \"POST /api/salary/create-pdf/11 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:21:42"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:21:44"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 5","timestamp":"2026-01-12 10:21:44"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:21:44 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:21:44"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:22:30"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: dawid2@gmail.com | ROLE: 2","timestamp":"2026-01-12 10:22:30"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:22:30 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 455 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:22:30"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:22:39"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:22:39"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:22:39 +0000] \"GET /api/auth/profile HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:22:39"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:22:41"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:22:41"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:22:41 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:22:41"}
+{"level":"info","message":"PDF_DOWNLOAD_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:22:43"}
+{"level":"warn","message":"PDF_DOWNLOAD_NOT_FOUND | USER_ID: 19","timestamp":"2026-01-12 10:22:43"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:22:43 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 24 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:22:43"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:22:59"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:22:59"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:22:59 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:22:59"}
+{"level":"info","message":"PDF_DOWNLOAD_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:23:01"}
+{"level":"warn","message":"PDF_DOWNLOAD_NOT_FOUND | USER_ID: 19","timestamp":"2026-01-12 10:23:01"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:23:01 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 24 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:23:01"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:26:10"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:26:10"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:26:10 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:26:10"}
+{"level":"info","message":"PDF_DOWNLOAD_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:26:11"}
+{"level":"warn","message":"PDF_DOWNLOAD_NOT_FOUND | USER_ID: 19","timestamp":"2026-01-12 10:26:11"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:26:11 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 24 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:26:11"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:27:36"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:27:36"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:27:36 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:27:36"}
+{"level":"info","message":"PDF_DOWNLOAD_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:27:38"}
+{"level":"warn","message":"PDF_DOWNLOAD_NOT_FOUND | USER_ID: 19","timestamp":"2026-01-12 10:27:38"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:27:38 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 24 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:27:38"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:29:07"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:29:07"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:29:07 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:29:07"}
+{"level":"info","message":"PDF_DOWNLOAD_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:29:09"}
+{"level":"warn","message":"PDF_DOWNLOAD_NOT_FOUND | USER_ID: 19","timestamp":"2026-01-12 10:29:09"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:29:09 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 36 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:29:09"}
+{"level":"info","message":"PDF_DOWNLOAD_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:29:11"}
+{"level":"warn","message":"PDF_DOWNLOAD_NOT_FOUND | USER_ID: 19","timestamp":"2026-01-12 10:29:11"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:29:11 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 36 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:29:11"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:29:16"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:29:17"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:29:17 +0000] \"GET /api/auth/profile HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:29:17"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:29:18"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:29:18"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:29:18 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:29:18"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:29:20"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:29:20"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:29:20 +0000] \"GET /api/auth/profile HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:29:20"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:29:21"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:29:21"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:29:21 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:29:21"}
+{"level":"info","message":"PDF_DOWNLOAD_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:29:23"}
+{"level":"warn","message":"PDF_DOWNLOAD_NOT_FOUND | USER_ID: 19","timestamp":"2026-01-12 10:29:23"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:29:23 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 36 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:29:23"}
+{"level":"info","message":"PDF_DOWNLOAD_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:29:57"}
+{"level":"warn","message":"PDF_DOWNLOAD_NOT_FOUND | USER_ID: 19","timestamp":"2026-01-12 10:29:57"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:29:57 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 36 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:29:57"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:32:01"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:32:01"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:32:01 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:32:01"}
+{"level":"info","message":"PDF_DOWNLOAD_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:32:02"}
+{"level":"warn","message":"PDF_DOWNLOAD_NOT_FOUND | USER_ID: 19","timestamp":"2026-01-12 10:32:02"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:32:02 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 36 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:32:02"}
+{"level":"info","message":"PDF_DOWNLOAD_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:33:21"}
+{"level":"warn","message":"PDF_DOWNLOAD_NOT_FOUND | USER_ID: 19","timestamp":"2026-01-12 10:33:21"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:33:21 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 36 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:33:21"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:34:40"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:34:40"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:34:40 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:34:40"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:34:41 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 21 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:34:41"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:34:50"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:34:50"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:34:50 +0000] \"GET /api/auth/profile HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:34:50"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:34:51"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:34:51"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:34:51 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:34:51"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:34:52 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 21 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:34:52"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:37:43 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 401 38 \"-\" \"PostmanRuntime/7.49.1\"","timestamp":"2026-01-12 10:37:43"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: chamothlakshitha600@gmail.com","timestamp":"2026-01-12 10:38:16"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: chamothlakshitha600@gmail.com | ROLE: 1","timestamp":"2026-01-12 10:38:16"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:38:16 +0000] \"POST /api/auth/login HTTP/1.1\" 200 476 \"-\" \"PostmanRuntime/7.49.1\"","timestamp":"2026-01-12 10:38:16"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 10","timestamp":"2026-01-12 10:38:30"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 10","timestamp":"2026-01-12 10:38:30"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:38:30 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 200 417 \"-\" \"PostmanRuntime/7.49.1\"","timestamp":"2026-01-12 10:38:30"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:38:54 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 200 1453 \"-\" \"PostmanRuntime/7.49.1\"","timestamp":"2026-01-12 10:38:54"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:41:44"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:41:44"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:41:44 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:41:44"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:41:50"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:41:50"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:41:50 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:41:50"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:41:52 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 21 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:41:52"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:42:30"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:42:30"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:42:30 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:42:30"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:42:32 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 21 \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:42:32"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:45:37"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:45:37"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:45:37 +0000] \"GET /api/auth/profile HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:45:37"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:45:38"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:45:38"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:45:38 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:45:38"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:45:40 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 404 21 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:45:40"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:47:37"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:47:37"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:47:37 +0000] \"GET /api/auth/profile HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36\"","timestamp":"2026-01-12 10:47:37"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: admin124@gmail.com","timestamp":"2026-01-12 10:47:55"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: admin124@gmail.com | ROLE: 1","timestamp":"2026-01-12 10:47:55"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:47:55 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:47:55"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:47:56"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 5","timestamp":"2026-01-12 10:47:56"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:47:56 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:47:56"}
+{"level":"info","message":"GET_ALL_SALARIES | BY: admin124@gmail.com","timestamp":"2026-01-12 10:48:01"}
+{"level":"info","message":"GET_ALL_SALARIES_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:48:01"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:01 +0000] \"GET /api/salary/all-salaries HTTP/1.1\" 200 873 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:01"}
+{"level":"info","message":"GET_ALL_USERS | BY: admin124@gmail.com","timestamp":"2026-01-12 10:48:08"}
+{"level":"info","message":"GET_ALL_USERS_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:48:08"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:08 +0000] \"GET /api/auth/all-users HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:08"}
+{"level":"info","message":"GET_ALL_SALARIES | BY: admin124@gmail.com","timestamp":"2026-01-12 10:48:13"}
+{"level":"info","message":"GET_ALL_SALARIES_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:48:13"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:13 +0000] \"GET /api/salary/all-salaries HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:13"}
+{"level":"info","message":"GET_SALARY_DETAILS_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 10","timestamp":"2026-01-12 10:48:20"}
+{"level":"info","message":"GET_SALARY_DETAILS_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 10 | EMP_ID: 19","timestamp":"2026-01-12 10:48:20"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:20 +0000] \"GET /api/salary/preview/10 HTTP/1.1\" 200 409 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:20"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 10","timestamp":"2026-01-12 10:48:22"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 10 | FILE: salary_report_10_1768243702155.pdf","timestamp":"2026-01-12 10:48:22"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:22 +0000] \"POST /api/salary/create-pdf/10 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:22"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 10","timestamp":"2026-01-12 10:48:23"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 10 | FILE: salary_report_10_1768243703602.pdf","timestamp":"2026-01-12 10:48:23"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:23 +0000] \"POST /api/salary/create-pdf/10 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:23"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:24 +0000] \"GET /uploads/reports/salary_report_10_1768243703602.pdf HTTP/1.1\" 200 1465 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:24"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 10","timestamp":"2026-01-12 10:48:29"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 10 | FILE: salary_report_10_1768243709066.pdf","timestamp":"2026-01-12 10:48:29"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:29 +0000] \"POST /api/salary/create-pdf/10 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:29"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 10","timestamp":"2026-01-12 10:48:32"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 10 | FILE: salary_report_10_1768243712407.pdf","timestamp":"2026-01-12 10:48:32"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:32 +0000] \"POST /api/salary/create-pdf/10 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:32"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 10","timestamp":"2026-01-12 10:48:33"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 10 | FILE: salary_report_10_1768243713021.pdf","timestamp":"2026-01-12 10:48:33"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:33 +0000] \"POST /api/salary/create-pdf/10 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:33"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 10","timestamp":"2026-01-12 10:48:33"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 10 | FILE: salary_report_10_1768243713240.pdf","timestamp":"2026-01-12 10:48:33"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:33 +0000] \"POST /api/salary/create-pdf/10 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:33"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:48:45"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 5","timestamp":"2026-01-12 10:48:45"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:48:45 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:48:45"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:49:01"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: dawid2@gmail.com | ROLE: 2","timestamp":"2026-01-12 10:49:01"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:49:01 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 455 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:49:01"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:49:11"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:49:11"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:49:11 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:49:11"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:49:12 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 200 1465 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:49:12"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:53:36"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: dawid2@gmail.com | ROLE: 2","timestamp":"2026-01-12 10:53:36"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:53:36 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 455 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:53:36"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: admin124@gmail.com","timestamp":"2026-01-12 10:54:16"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: admin124@gmail.com | ROLE: 1","timestamp":"2026-01-12 10:54:16"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:54:16 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:54:16"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:54:17"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 5","timestamp":"2026-01-12 10:54:17"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:54:17 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:54:17"}
+{"level":"info","message":"GET_ALL_USERS | BY: admin124@gmail.com","timestamp":"2026-01-12 10:54:34"}
+{"level":"info","message":"GET_ALL_USERS_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:54:34"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:54:34 +0000] \"GET /api/auth/all-users HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:54:34"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:54:41"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 5","timestamp":"2026-01-12 10:54:41"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:54:41 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:54:41"}
+{"level":"info","message":"GET_ALL_USERS | BY: admin124@gmail.com","timestamp":"2026-01-12 10:54:43"}
+{"level":"info","message":"GET_ALL_USERS_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:54:43"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:54:43 +0000] \"GET /api/auth/all-users HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:54:43"}
+{"level":"info","message":"SALARY_CALC_ATTEMPT | BY: admin124@gmail.com | EMP_ID: 27","timestamp":"2026-01-12 10:55:10"}
+{"level":"info","message":"SALARY_CALC_SUCCESS | BY: admin124@gmail.com | EMP_ID: 27 | NET_SALARY: 21730","timestamp":"2026-01-12 10:55:10"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:55:10 +0000] \"POST /api/salary/calculate HTTP/1.1\" 201 63 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:55:10"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:55:10"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 6","timestamp":"2026-01-12 10:55:10"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:55:10 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 200 53 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:55:10"}
+{"level":"info","message":"GET_ALL_SALARIES | BY: admin124@gmail.com","timestamp":"2026-01-12 10:55:11"}
+{"level":"info","message":"GET_ALL_SALARIES_SUCCESS | BY: admin124@gmail.com | COUNT: 6","timestamp":"2026-01-12 10:55:11"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:55:11 +0000] \"GET /api/salary/all-salaries HTTP/1.1\" 200 1042 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:55:11"}
+{"level":"info","message":"GET_SALARY_DETAILS_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 13","timestamp":"2026-01-12 10:55:20"}
+{"level":"info","message":"GET_SALARY_DETAILS_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 13 | EMP_ID: 27","timestamp":"2026-01-12 10:55:20"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:55:20 +0000] \"GET /api/salary/preview/13 HTTP/1.1\" 200 406 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:55:20"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 13","timestamp":"2026-01-12 10:55:22"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 13 | FILE: salary_report_13_1768244122152.pdf","timestamp":"2026-01-12 10:55:22"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:55:22 +0000] \"POST /api/salary/create-pdf/13 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:55:22"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:55:31"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 6","timestamp":"2026-01-12 10:55:31"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:55:31 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:55:31"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:55:33"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 6","timestamp":"2026-01-12 10:55:33"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:55:33 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:55:33"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:55:47"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: dawid2@gmail.com | ROLE: 2","timestamp":"2026-01-12 10:55:48"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:55:48 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 455 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:55:48"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:55:52"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: dawid2@gmail.com | ROLE: 2","timestamp":"2026-01-12 10:55:52"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:55:52 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 455 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:55:52"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:56:09"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 10:56:09"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:56:09 +0000] \"GET /api/auth/profile HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:56:09"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 19","timestamp":"2026-01-12 10:56:16"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 19","timestamp":"2026-01-12 10:56:16"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:56:16 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:56:16"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:56:18 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:56:18"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: admin124@gmail.com","timestamp":"2026-01-12 10:58:03"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: admin124@gmail.com | ROLE: 1","timestamp":"2026-01-12 10:58:03"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:58:03 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:58:03"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:58:04"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 6","timestamp":"2026-01-12 10:58:04"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:58:04 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:58:04"}
+{"level":"info","message":"GET_ALL_USERS | BY: admin124@gmail.com","timestamp":"2026-01-12 10:58:08"}
+{"level":"info","message":"GET_ALL_USERS_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:58:08"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:58:08 +0000] \"GET /api/auth/all-users HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:58:08"}
+{"level":"info","message":"GET_ALL_SALARIES | BY: admin124@gmail.com","timestamp":"2026-01-12 10:58:10"}
+{"level":"info","message":"GET_ALL_SALARIES_SUCCESS | BY: admin124@gmail.com | COUNT: 6","timestamp":"2026-01-12 10:58:10"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:58:10 +0000] \"GET /api/salary/all-salaries HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:58:10"}
+{"level":"info","message":"DELETE_SALARY_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 13","timestamp":"2026-01-12 10:58:14"}
+{"level":"info","message":"DELETE_SALARY_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 13","timestamp":"2026-01-12 10:58:14"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:58:14 +0000] \"DELETE /api/salary/delete/13 HTTP/1.1\" 200 29 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:58:14"}
+{"level":"info","message":"DELETE_SALARY_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 12","timestamp":"2026-01-12 10:58:15"}
+{"level":"info","message":"DELETE_SALARY_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 12","timestamp":"2026-01-12 10:58:15"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:58:15 +0000] \"DELETE /api/salary/delete/12 HTTP/1.1\" 200 29 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:58:15"}
+{"level":"info","message":"DELETE_SALARY_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 5","timestamp":"2026-01-12 10:58:19"}
+{"level":"info","message":"DELETE_SALARY_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 5","timestamp":"2026-01-12 10:58:19"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:58:19 +0000] \"DELETE /api/salary/delete/5 HTTP/1.1\" 200 29 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:58:19"}
+{"level":"info","message":"GET_ALL_USERS | BY: admin124@gmail.com","timestamp":"2026-01-12 10:58:21"}
+{"level":"info","message":"GET_ALL_USERS_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:58:21"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:58:21 +0000] \"GET /api/auth/all-users HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:58:21"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:58:43"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 3","timestamp":"2026-01-12 10:58:43"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:58:43 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 200 53 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:58:43"}
+{"level":"info","message":"GET_ALL_USERS | BY: admin124@gmail.com","timestamp":"2026-01-12 10:58:44"}
+{"level":"info","message":"GET_ALL_USERS_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:58:44"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:58:44 +0000] \"GET /api/auth/all-users HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:58:44"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:59:13"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 3","timestamp":"2026-01-12 10:59:13"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:59:13 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:59:13"}
+{"level":"info","message":"GET_ALL_USERS | BY: admin124@gmail.com","timestamp":"2026-01-12 10:59:15"}
+{"level":"info","message":"GET_ALL_USERS_SUCCESS | BY: admin124@gmail.com | COUNT: 5","timestamp":"2026-01-12 10:59:15"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:59:15 +0000] \"GET /api/auth/all-users HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:59:15"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 10:59:33"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 3","timestamp":"2026-01-12 10:59:33"}
+{"level":"info","message":"::1 - - [12/Jan/2026:18:59:33 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 10:59:33"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: admin124@gmail.com","timestamp":"2026-01-12 11:10:25"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: admin124@gmail.com | ROLE: 1","timestamp":"2026-01-12 11:10:25"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:10:25 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:10:25"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 11:10:26"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 5 | EMPLOYEES: 3 | SALARIES: 3","timestamp":"2026-01-12 11:10:26"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:10:26 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:10:26"}
+{"level":"info","message":"SIGNUP_ATTEMPT | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:10:52"}
+{"level":"info","message":"SIGNUP_SUCCESS | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:10:52"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:10:52 +0000] \"POST /api/auth/signup/ HTTP/1.1\" 201 39 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:10:52"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:11:30"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: srimal1@gmail.com | ROLE: 2","timestamp":"2026-01-12 11:11:30"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:11:30 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:11:30"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:11:40"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:11:40"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:11:40 +0000] \"GET /api/auth/profile HTTP/1.1\" 200 176 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:11:40"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:12:42 +0000] \"POST /api/auth/login/ HTTP/1.1\" 400 86 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:12:42"}
+{"level":"info","message":"SIGNUP_ATTEMPT | EMAIL: sdsdasd@gmail.com","timestamp":"2026-01-12 11:17:07"}
+{"level":"info","message":"SIGNUP_SUCCESS | EMAIL: sdsdasd@gmail.com","timestamp":"2026-01-12 11:17:07"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:17:07 +0000] \"POST /api/auth/signup/ HTTP/1.1\" 201 39 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:17:07"}
+{"level":"info","message":"SIGNUP_ATTEMPT | EMAIL: dasasdas@gmail.com","timestamp":"2026-01-12 11:17:57"}
+{"level":"info","message":"SIGNUP_SUCCESS | EMAIL: dasasdas@gmail.com","timestamp":"2026-01-12 11:17:57"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:17:57 +0000] \"POST /api/auth/signup/ HTTP/1.1\" 201 39 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:17:57"}
+{"level":"info","message":"SIGNUP_ATTEMPT | EMAIL: dsdsa@gmail.com","timestamp":"2026-01-12 11:21:43"}
+{"level":"info","message":"SIGNUP_SUCCESS | EMAIL: dsdsa@gmail.com","timestamp":"2026-01-12 11:21:43"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:21:43 +0000] \"POST /api/auth/signup/ HTTP/1.1\" 201 39 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:21:43"}
+{"level":"info","message":"SIGNUP_ATTEMPT | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:24:07"}
+{"level":"info","message":"SIGNUP_SUCCESS | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:24:07"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:24:07 +0000] \"POST /api/auth/signup/ HTTP/1.1\" 201 39 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:24:07"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:24:18"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: srimal1@gmail.com | ROLE: 2","timestamp":"2026-01-12 11:24:18"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:24:18 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:24:18"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:24:57"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: srimal1@gmail.com | ROLE: 2","timestamp":"2026-01-12 11:24:57"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:24:57 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:24:57"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:27:21"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: srimal1@gmail.com | ROLE: 2","timestamp":"2026-01-12 11:27:21"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:27:21 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:27:21"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:27:55"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: srimal1@gmail.com | ROLE: 2","timestamp":"2026-01-12 11:27:55"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:27:55 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:27:55"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:27:55"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: srimal1@gmail.com","timestamp":"2026-01-12 11:27:55"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:27:55 +0000] \"GET /api/auth/profile HTTP/1.1\" 200 176 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:27:55"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 11:28:18"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: dawid2@gmail.com | ROLE: 2","timestamp":"2026-01-12 11:28:18"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:28:18 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 455 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:28:18"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 11:28:21"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: dawid2@gmail.com","timestamp":"2026-01-12 11:28:21"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:28:21 +0000] \"GET /api/auth/profile HTTP/1.1\" 200 180 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:28:21"}
+{"level":"info","message":"SIGNUP_ATTEMPT | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:28:42"}
+{"level":"info","message":"SIGNUP_SUCCESS | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:28:42"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:28:42 +0000] \"POST /api/auth/signup/ HTTP/1.1\" 201 39 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:28:42"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:28:52"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: srimal2@gmail.com | ROLE: 2","timestamp":"2026-01-12 11:28:53"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:28:53 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 448 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:28:53"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:28:55"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:28:55"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:28:55 +0000] \"GET /api/auth/profile HTTP/1.1\" 200 177 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:28:55"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 33","timestamp":"2026-01-12 11:28:56"}
+{"level":"warn","message":"GET_MY_SALARY_NOT_FOUND | USER_ID: 33","timestamp":"2026-01-12 11:28:56"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:28:56 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 404 24 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:28:56"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:29:03"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:29:03"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:29:03 +0000] \"GET /api/auth/profile HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:29:03"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:29:08"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:29:08"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:29:08 +0000] \"GET /api/auth/profile HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:29:08"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 33","timestamp":"2026-01-12 11:29:14"}
+{"level":"warn","message":"GET_MY_SALARY_NOT_FOUND | USER_ID: 33","timestamp":"2026-01-12 11:29:14"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:29:14 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 404 24 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:29:14"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: admin124@gmail.com","timestamp":"2026-01-12 11:29:53"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: admin124@gmail.com | ROLE: 1","timestamp":"2026-01-12 11:29:53"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:29:53 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 445 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:29:53"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 11:29:53"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 7 | EMPLOYEES: 5 | SALARIES: 3","timestamp":"2026-01-12 11:29:53"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:29:53 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 200 53 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:29:53"}
+{"level":"info","message":"GET_ALL_USERS | BY: admin124@gmail.com","timestamp":"2026-01-12 11:30:22"}
+{"level":"info","message":"GET_ALL_USERS_SUCCESS | BY: admin124@gmail.com | COUNT: 7","timestamp":"2026-01-12 11:30:22"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:30:22 +0000] \"GET /api/auth/all-users HTTP/1.1\" 200 1279 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:30:22"}
+{"level":"info","message":"GET_ALL_SALARIES | BY: admin124@gmail.com","timestamp":"2026-01-12 11:30:32"}
+{"level":"info","message":"GET_ALL_SALARIES_SUCCESS | BY: admin124@gmail.com | COUNT: 3","timestamp":"2026-01-12 11:30:32"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:30:32 +0000] \"GET /api/salary/all-salaries HTTP/1.1\" 200 527 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:30:32"}
+{"level":"info","message":"GET_ALL_USERS | BY: admin124@gmail.com","timestamp":"2026-01-12 11:30:36"}
+{"level":"info","message":"GET_ALL_USERS_SUCCESS | BY: admin124@gmail.com | COUNT: 7","timestamp":"2026-01-12 11:30:36"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:30:36 +0000] \"GET /api/auth/all-users HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:30:36"}
+{"level":"info","message":"SALARY_CALC_ATTEMPT | BY: admin124@gmail.com | EMP_ID: 33","timestamp":"2026-01-12 11:31:12"}
+{"level":"info","message":"SALARY_CALC_SUCCESS | BY: admin124@gmail.com | EMP_ID: 33 | NET_SALARY: 24125","timestamp":"2026-01-12 11:31:12"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:31:12 +0000] \"POST /api/salary/calculate HTTP/1.1\" 201 63 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:31:12"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 11:31:13"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 7 | EMPLOYEES: 5 | SALARIES: 4","timestamp":"2026-01-12 11:31:13"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:31:13 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 200 53 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:31:13"}
+{"level":"info","message":"GET_ALL_SALARIES | BY: admin124@gmail.com","timestamp":"2026-01-12 11:31:14"}
+{"level":"info","message":"GET_ALL_SALARIES_SUCCESS | BY: admin124@gmail.com | COUNT: 4","timestamp":"2026-01-12 11:31:14"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:31:14 +0000] \"GET /api/salary/all-salaries HTTP/1.1\" 200 696 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:31:14"}
+{"level":"info","message":"GET_SALARY_DETAILS_ATTEMPT | BY: admin124@gmail.com | SALARY_ID: 14","timestamp":"2026-01-12 11:31:21"}
+{"level":"info","message":"GET_SALARY_DETAILS_SUCCESS | BY: admin124@gmail.com | SALARY_ID: 14 | EMP_ID: 33","timestamp":"2026-01-12 11:31:21"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:31:21 +0000] \"GET /api/salary/preview/14 HTTP/1.1\" 200 404 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:31:21"}
+{"level":"info","message":"PDF_GENERATE_ATTEMPT | BY: UNKNOWN_USER | SALARY_ID: 14","timestamp":"2026-01-12 11:31:24"}
+{"level":"info","message":"PDF_GENERATE_SUCCESS | BY: UNKNOWN_USER | SALARY_ID: 14 | FILE: salary_report_14_1768246284873.pdf","timestamp":"2026-01-12 11:31:24"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:31:24 +0000] \"POST /api/salary/create-pdf/14 HTTP/1.1\" 200 106 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:31:24"}
+{"level":"info","message":"DASHBOARD_STATS_REQUEST | BY: admin124@gmail.com","timestamp":"2026-01-12 11:31:31"}
+{"level":"info","message":"DASHBOARD_STATS_SUCCESS | BY: admin124@gmail.com | USERS: 7 | EMPLOYEES: 5 | SALARIES: 4","timestamp":"2026-01-12 11:31:31"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:31:31 +0000] \"GET /api/dashboard/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:31:31"}
+{"level":"info","message":"LOGIN_ATTEMPT | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:31:44"}
+{"level":"info","message":"LOGIN_SUCCESS | EMAIL: srimal2@gmail.com | ROLE: 2","timestamp":"2026-01-12 11:31:44"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:31:44 +0000] \"POST /api/auth/login/ HTTP/1.1\" 200 448 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:31:44"}
+{"level":"info","message":"GET_MY_SALARY_ATTEMPT | USER_ID: 33","timestamp":"2026-01-12 11:31:45"}
+{"level":"info","message":"GET_MY_SALARY_SUCCESS | USER_ID: 33","timestamp":"2026-01-12 11:31:45"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:31:45 +0000] \"GET /api/salary/my-salary HTTP/1.1\" 200 404 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:31:45"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:31:48 +0000] \"GET /api/salary/my-salary/download HTTP/1.1\" 200 1458 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:31:48"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:38:24"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:38:24"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:38:24 +0000] \"GET /api/auth/profile HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:38:24"}
+{"level":"info","message":"GET_PROFILE_ATTEMPT | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:38:36"}
+{"level":"info","message":"GET_PROFILE_SUCCESS | EMAIL: srimal2@gmail.com","timestamp":"2026-01-12 11:38:36"}
+{"level":"info","message":"::1 - - [12/Jan/2026:19:38:36 +0000] \"GET /api/auth/profile HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\"","timestamp":"2026-01-12 11:38:36"}
